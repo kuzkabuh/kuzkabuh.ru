@@ -1,0 +1,4 @@
+<div class="alert alert-success">
+  Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время.
+</div>
+<div class="small text-muted">Если нужно срочно: {{ company.phone }} · <a href="mailto:{{ company.email }}">{{ company.email }}</a> · <a href="https://t.me/{{ company.telegram|cut:'@' }}" target="_blank">{{ company.telegram }}</a></div>

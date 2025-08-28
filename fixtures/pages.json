@@ -1,0 +1,7 @@
+[
+  {"slug": "home", "title": "Главная"},
+  {"slug": "services", "title": "Услуги"},
+  {"slug": "pricing", "title": "Прайс"},
+  {"slug": "blog", "title": "Блог"},
+  {"slug": "contacts", "title": "Контакты"}
+]

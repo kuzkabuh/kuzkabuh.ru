@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<section class="error-hero" style="min-height:60vh;display:flex;align-items:center;justify-content:center;">
+  <div style="text-align:center;max-width:720px;padding:24px;">
+    <div style="font-size:88px;line-height:1;margin-bottom:8px;">{% block error_code %}{% endblock %}</div>
+    <h1 style="margin:0 0 8px;">{% block error_title %}{% endblock %}</h1>
+    <p style="color:#666;margin:0 auto 24px;max-width:560px;">{% block error_message %}{% endblock %}</p>
+    <div style="display:inline-flex;gap:12px;">
+      <a class="btn btn-primary" href="{% url 'home' %}">На главную</a>
+      <a class="btn" href="{% url 'contacts' %}">Сообщить об ошибке</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

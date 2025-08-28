@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Договор № {{ contract.id }}</title>
+  <style>
+    body { font-family: DejaVu Sans, sans-serif; font-size: 12pt; }
+    h1,h2,h3 { margin: 0 0 10px 0; }
+    .muted { color: #666; }
+    .box { border:1px solid #000; padding:10px; margin-top:10px;}
+    table { width:100%; border-collapse: collapse; }
+    td, th { border:1px solid #000; padding:6px; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <h1>Договор оказания бухгалтерских услуг № {{ contract.id }}</h1>
+  <div class="muted">Версия {{ version }} · от {{ date|date:"d.m.Y" }}</div>
+
+  <h2>1. Стороны</h2>
+  <p><strong>Исполнитель:</strong> {{ company.name }}, ОГРНИП {{ company.ogrnip }}, ИНН {{ company.inn }}.</p>
+  <p><strong>Заказчик:</strong> {{ contract.client_name }}, ИНН {{ contract.client_inn }}; Email {{ contract.client_email }}, Тел. {{ contract.client_phone }}.</p>
+
+  <h2>2. Предмет договора</h2>
+  <p>Исполнитель оказывает бухгалтерские услуги селлеру маркетплейсов, включая учет комиссионной торговли, подготовку и сдачу отчетности, консультации.</p>
+
+  <h2>3. Стоимость и порядок расчетов</h2>
+  <p>Стоимость определяется по действующим тарифам Исполнителя. Оплата безналичная по реквизитам:</p>
+  <div class="box">
+    Банк: {{ company.bank }}<br>
+    Р/с: {{ company.rs }}<br>
+    БИК: {{ company.bik }} · К/с: {{ company.ks }}
+  </div>
+
+  <h2>4. Права и обязанности</h2>
+  <p>Исполнитель своевременно оказывает услуги; Заказчик предоставляет документы и информацию, необходимые для ведения учета.</p>
+
+  <h2>5. Ответственность</h2>
+  <p>Стороны несут ответственность согласно законодательству РФ.</p>
+
+  <h2>6. Срок действия</h2>
+  <p>Договор вступает в силу с даты подписания и действует до полного исполнения обязательств.</p>
+
+  <h2>7. Реквизиты</h2>
+  <table>
+    <tr>
+      <th>Исполнитель</th>
+      <th>Заказчик</th>
+    </tr>
+    <tr>
+      <td>
+        {{ company.name }}<br>
+        ОГРНИП {{ company.ogrnip }}<br>
+        ИНН {{ company.inn }}<br>
+        Email: {{ company.email }}<br>
+        Тел.: {{ company.phone }}
+      </td>
+      <td>
+        {{ contract.client_name }}<br>
+        ИНН {{ contract.client_inn }}<br>
+        Email: {{ contract.client_email }}<br>
+        Тел.: {{ contract.client_phone }}
+      </td>
+    </tr>
+  </table>
+
+  <p class="muted">Подпись Исполнителя и Заказчика подтверждается обменом электронными документами/сканами.</p>
+</body>
+</html>

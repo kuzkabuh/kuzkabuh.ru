@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Публичная оферта — KUZ’KA.BUH{% endblock %}
+{% block content %}
+<h1>Публичная оферта на оказание бухгалтерских услуг</h1>
+<p><strong>Исполнитель:</strong> {{ company.name }}, ОГРНИП {{ company.ogrnip }}, ИНН {{ company.inn }}.</p>
+<p><strong>Предмет:</strong> бухгалтерское сопровождение селлеров маркетплейсов.</p>
+<p><strong>Оплата:</strong> безналичный расчет по реквизитам: Банк {{ company.bank }}, р/с {{ company.rs }}, БИК {{ company.bik }}, к/с {{ company.ks }}.</p>
+<p><strong>Порядок акцепта:</strong> направление заявки, подписание договора/акта, оплата.</p>
+<p><strong>Ответственность:</strong> по действующему законодательству РФ.</p>
+<p><strong>Срок действия оферты:</strong> бессрочно до опубликования новой версии.</p>
+{% endblock %}

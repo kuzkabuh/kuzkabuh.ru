@@ -1,0 +1,24 @@
+# /etc/systemd/system/kuzkabuh.service
+[Unit]
+Description=gunicorn daemon for KUZ'KA.BUH
+Requires=kuzkabuh.socket
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/kuzkabuh
+Environment="DJANGO_SETTINGS_MODULE=apps.core.settings"
+EnvironmentFile=/srv/kuzkabuh/.env
+ExecStart=/srv/kuzkabuh/venv/bin/gunicorn --workers 3 --bind unix:/run/kuzkabuh/gunicorn.sock apps.core.wsgi:application
+Restart=always
+RestartSec=3
+RuntimeDirectory=kuzkabuh
+RuntimeDirectoryMode=0755
+
+# логи создадим через journald; опционально файлы:
+# StandardOutput=append:/var/log/kuzkabuh/gunicorn.out.log
+# StandardError=append:/var/log/kuzkabuh/gunicorn.err.log
+
+[Install]
+WantedBy=multi-user.target

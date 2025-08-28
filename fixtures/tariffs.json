@@ -1,0 +1,62 @@
+[
+  {
+    "model": "pricing.tariff",
+    "pk": 1,
+    "fields": {
+      "code": "start",
+      "name": "Старт",
+      "description": "Для новых селлеров и НПД.",
+      "min_price": 7000,
+      "max_price": 12000,
+      "sla_hours": 24,
+      "limits": "До 300 заказов/мес; до 500 тыс. ₽ оборота",
+      "includes": "Сдача отчетности; консультации до 1 ч/нед; сверка комиссий раз в мес.",
+      "order": 1
+    }
+  },
+  {
+    "model": "pricing.tariff",
+    "pk": 2,
+    "fields": {
+      "code": "grow",
+      "name": "Рост",
+      "description": "Для растущих селлеров на УСН.",
+      "min_price": 12000,
+      "max_price": 22000,
+      "sla_hours": 12,
+      "limits": "До 1000 заказов/мес; до 1 млн ₽ оборота",
+      "includes": "Ежемесячная отчетность; консультации до 2 ч/нед; сверка комиссий 2 раза/мес.",
+      "order": 2
+    }
+  },
+  {
+    "model": "pricing.tariff",
+    "pk": 3,
+    "fields": {
+      "code": "pro",
+      "name": "Профи",
+      "description": "ОСНО или высокий оборот.",
+      "min_price": 22000,
+      "max_price": 45000,
+      "sla_hours": 8,
+      "limits": "Свыше 1000 заказов/мес; до 3 млн ₽ оборота",
+      "includes": "Полная отчетность; консультации до 4 ч/нед; еженедельные сверки.",
+      "order": 3
+    }
+  },
+  {
+    "model": "pricing.tariff",
+    "pk": 4,
+    "fields": {
+      "code": "corp",
+      "name": "Корп",
+      "description": "Индивидуальное обслуживание.",
+      "min_price": 50000,
+      "max_price": 90000,
+      "sla_hours": 4,
+      "limits": "Индивидуальные условия",
+      "includes": "Выделенная команда; регламенты; интеграции.",
+      "order": 4
+    }
+  }
+]

@@ -1,0 +1,15 @@
+:root{
+  --brand-bg:#0f1115;
+  --brand-accent:#c5a46d; /* золото */
+  --brand-accent-2:#1e6bd6; /* синий */
+}
+body { background-color:#fff; }
+.navbar, footer { background-color: var(--brand-bg) !important; }
+.btn-primary { background-color: var(--brand-accent-2); border-color: var(--brand-accent-2); }
+.btn-warning { background-color: var(--brand-accent); border-color: var(--brand-accent); color:#000; }
+.card { border-radius: 1rem; }
+.hero {
+  background: radial-gradient(1000px 600px at 10% 0%, rgba(197,164,109,.15), transparent), 
+              radial-gradient(800px 500px at 90% 10%, rgba(30,107,214,.10), transparent);
+}
+.lazy { filter: blur(4px); }

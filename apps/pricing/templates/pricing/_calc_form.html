@@ -1,0 +1,24 @@
+<div class="col-md-4">
+  <label class="form-label">Режим</label>
+  <select class="form-select" name="regime">
+    {% for value,label in form.fields.regime.choices %}
+      <option value="{{ value }}" {% if form.regime.value == value %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+</div>
+<div class="col-md-4">
+  <label class="form-label">Заказы/мес</label>
+  <input type="number" name="orders_per_month" class="form-control" value="{{ form.orders_per_month.value|default:0 }}">
+</div>
+<div class="col-md-4">
+  <label class="form-label">Оборот/мес, ₽</label>
+  <input type="number" name="turnover" class="form-control" value="{{ form.turnover.value|default:0 }}">
+</div>
+<div class="col-md-4">
+  <label class="form-label">Сотрудники</label>
+  <input type="number" name="employees" class="form-control" value="{{ form.employees.value|default:0 }}">
+</div>
+<div class="col-md-4">
+  <label class="form-label">Первичка/мес</label>
+  <input type="number" name="paperwork" class="form-control" value="{{ form.paperwork.value|default:0 }}">
+</div>

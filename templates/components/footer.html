@@ -1,0 +1,24 @@
+<footer class="bg-dark text-light mt-5">
+  <div class="container py-4 small">
+    <div class="row">
+      <div class="col-md-6">
+        <strong>KUZ’KA.BUH — бухгалтерия для селлеров маркетплейсов</strong><br>
+        {{ company.name }} · ОГРНИП {{ company.ogrnip }} · ИНН {{ company.inn }}<br>
+        Банк: {{ company.bank }} · Р/с {{ company.rs }} · БИК {{ company.bik }} · К/с {{ company.ks }}<br>
+        Тел.: {{ company.phone }} · Email: <a class="link-light" href="mailto:{{ company.email }}">{{ company.email }}</a> · Telegram: <a class="link-light" href="https://t.me/{{ company.telegram|cut:'@' }}" target="_blank">{{ company.telegram }}</a>
+      </div>
+      <div class="col-md-3">
+        <ul class="list-unstyled">
+          <li><a class="link-light" href="/legal/policy/">Политика ПДн</a></li>
+          <li><a class="link-light" href="/legal/consent/">Согласие ПДн</a></li>
+          <li><a class="link-light" href="/legal/offer/">Публичная оферта</a></li>
+          <li><a class="link-light" href="/sitemap.xml">Sitemap</a></li>
+          <li><a class="link-light" href="/robots.txt">Robots</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <div>© {{ now|date:"Y" }} kuzkabuh.ru</div>
+      </div>
+    </div>
+  </div>
+</footer>

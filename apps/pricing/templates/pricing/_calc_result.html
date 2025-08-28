@@ -1,0 +1,14 @@
+{% load static %}
+{% load humanize %}
+{% if result %}
+<div class="alert alert-info">
+  <div class="fw-bold">Рекомендованный пакет: {{ result.tariff_name }}</div>
+  <div>Диапазон цены: <span class="fw-bold">{{ result.price_min }}–{{ result.price_max }} ₽</span></div>
+  <div class="small text-muted">{{ result.notes }}</div>
+  <div class="mt-2">
+    <a href="/contacts/#lead" class="btn btn-warning btn-sm">Оставить заявку</a>
+  </div>
+</div>
+{% else %}
+<div class="alert alert-secondary">Заполните параметры и нажмите «Рассчитать».</div>
+{% endif %}

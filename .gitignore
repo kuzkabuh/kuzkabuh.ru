@@ -1,0 +1,36 @@
+# Общие
+.DS_Store
+*.log
+logs/
+tmp/
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+
+# PHP/Laravel/WordPress
+vendor/
+storage/
+wp-content/uploads/
+.env.*.local
+
+# Конфиги/секреты
+.env
+*.key
+*.pem
+*.crt
+*.pfx
+
+# Бэкапы/архивы
+*.zip
+*.tar
+*.tar.gz
+*.bak

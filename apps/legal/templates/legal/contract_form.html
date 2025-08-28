@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Типовой договор (PDF) — KUZ’KA.BUH{% endblock %}
+{% block content %}
+<h1>Типовой договор</h1>
+<p class="text-muted">Заполните реквизиты — мы сформируем PDF-договор автоматически.</p>
+<form method="post" class="row g-3">
+  {% csrf_token %}
+  <div class="col-md-6">
+    <label class="form-label">Наименование/ФИО</label>
+    {{ form.client_name|as_widget:{"class":"form-control"} }}
+  </div>
+  <div class="col-md-6">
+    <label class="form-label">ИНН</label>
+    {{ form.client_inn|as_widget:{"class":"form-control"} }}
+  </div>
+  <div class="col-md-6">
+    <label class="form-label">Email</label>
+    {{ form.client_email|as_widget:{"class":"form-control"} }}
+  </div>
+  <div class="col-md-6">
+    <label class="form-label">Телефон</label>
+    {{ form.client_phone|as_widget:{"class":"form-control"} }}
+  </div>
+  <div class="col-12 form-check">
+    {{ form.consent|as_widget:{"class":"form-check-input"} }}
+    <label class="form-check-label">Согласен(а) с <a href="/legal/offer/" target="_blank">условиями оферты</a> и обработкой ПДн</label>
+  </div>
+  <div class="col-12 d-grid d-md-flex gap-2">
+    <button class="btn btn-primary" type="submit">Сформировать PDF</button>
+    <a href="/legal/offer/" class="btn btn-outline-secondary" target="_blank">Посмотреть оферту</a>
+  </div>
+</form>
+{% endblock %}

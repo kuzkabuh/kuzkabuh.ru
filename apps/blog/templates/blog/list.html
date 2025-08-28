@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Блог — KUZ’KA.BUH{% endblock %}
+{% block content %}
+<h1>Блог</h1>
+<div class="list-group">
+  {% for p in posts %}
+    <a href="/blog/{{ p.slug }}/" class="list-group-item list-group-item-action">
+      <h5 class="mb-1">{{ p.title }}</h5>
+      <p class="mb-1">{{ p.excerpt }}</p>
+      <small class="text-muted">{{ p.created_at|date:"d.m.Y" }}</small>
+    </a>
+  {% empty %}
+    <div class="alert alert-secondary">Пока нет статей.</div>
+  {% endfor %}
+</div>
+{% endblock %}
